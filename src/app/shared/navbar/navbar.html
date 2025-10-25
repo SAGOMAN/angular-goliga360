@@ -1,0 +1,67 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+  <!-- Brand -->
+  <a class="navbar-brand d-flex align-items-center" routerLink="/">
+    <i class="fas fa-futbol me-2"></i>
+    <span>San Patricio</span>
+  </a>
+
+  <!-- Botón hamburguesa -->
+  <button 
+    class="navbar-toggler" 
+    type="button" 
+    data-bs-toggle="collapse" 
+    data-bs-target="#navbarNav" 
+    aria-controls="navbarNav" 
+    aria-expanded="false" 
+    aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <!-- Menú colapsable -->
+  <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav me-auto">
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/bienvenida" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+          <i class="fas fa-home me-1"></i>Inicio
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/tabla-posiciones" routerLinkActive="active">
+          <i class="fas fa-users me-1"></i>Tabla de Posiciones
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/jugadores" routerLinkActive="active">
+          <i class="fas fa-trophy me-1"></i>Goleadores
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/proximos-partidos" routerLinkActive="active">
+          <i class="fas fa-calendar-alt me-1"></i>Proximos Partidos
+        </a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" routerLink="/informacion-liga" routerLinkActive="active">
+          <i class="fas fa-info-circle me-1"></i>Información de la Liga
+        </a>
+      </li>
+    </ul>
+
+    <!-- Menú del usuario (lado derecho) -->
+    <ul class="navbar-nav">
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+          <i class="fas fa-user me-1"></i>Usuario
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end">
+          <li><a class="dropdown-item" href="#"><i class="fas fa-user me-2"></i>Perfil</a></li>
+          <li><a class="dropdown-item" href="#"><i class="fas fa-cog me-2"></i>Configuración</a></li>
+          <li><hr class="dropdown-divider"></li>
+          <li><a class="dropdown-item" href="#"><i class="fas fa-sign-out-alt me-2"></i>Cerrar Sesión</a></li>
+        </ul>
+      </li>
+    </ul>
+  </div>
+</nav>
+  

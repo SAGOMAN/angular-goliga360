@@ -1,0 +1,42 @@
+export const dataExample = [
+    {
+        nombre: 'Juan Perez',
+        equipo: 'San Patricio',
+        goles: 10,
+        asistencias: 5,
+        partidos: 10,
+        logo: 'https://goliga360.com/sanpatricio/administrator/img/equipos/101.jpeg',
+    },
+    {
+        nombre: 'Cristiano Ronaldo',
+        equipo: 'Barcelona',
+        goles: 20,
+        asistencias: 5,
+        partidos: 5,
+        logo: 'https://goliga360.com/sanpatricio/administrator/img/equipos/102.jpeg',
+    },
+    {
+        nombre: 'Pedro Perez',
+        equipo: 'Milan',
+        goles: 5,
+        asistencias: 7,
+        partidos: 5,
+        logo: 'https://goliga360.com/sanpatricio/administrator/img/equipos/103.jpeg',
+    },
+    {
+        nombre: 'Luis Perez',
+        equipo: 'Emelec',
+        goles: 8,
+        asistencias: 9,
+        partidos: 8,
+        logo: 'https://goliga360.com/sanpatricio/administrator/img/equipos/104.jpeg',
+    },
+    {
+        nombre: 'Carlos Jaramillo',
+        equipo: 'River FC',
+        goles: 12,
+        asistencias: 10,
+        partidos: 12,
+        logo: 'https://goliga360.com/sanpatricio/administrator/img/equipos/105.jpeg',
+    },
+]

@@ -1,0 +1,115 @@
+<!-- Tabla de posiciones -->
+<div class="row">
+    <h4>{{ title }}</h4>
+    <hr>
+    <div class="col-lg-4 col-md-4 col-sm-4" style="text-align: end;">
+        <label for="">Etapa</label>
+    </div>
+    <div class="col-lg-4 col-md-4 col-sm-4">
+        <!-- Filtro de Etapa -->
+        <select class="form-select" aria-label="Default select example">
+            <option selected>Selecciona una etapa</option>
+            <option value="1">Primera Etapa</option>
+            <option value="2">Finales</option>
+        </select>
+
+    </div>
+
+    <div class="col-lg-4 col-md-4 col-sm-4">
+        <button class="btn btn-primary">Filtrar</button>
+    </div>
+</div>
+
+<div class="row" style="margin-top: 20px;" >
+    <div class="col-lg-12 col-md-12 col-sm-12" >
+        <table class="table table-sport table-striped">
+            <thead>
+                <tr>
+                    <th>Maxima / Masculino</th>
+                    <th>PJ</th>
+                    <th>PG</th>
+                    <th>PE</th>
+                    <th>PP</th>
+                    <th>PT</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let item of dataTable">
+                    <td>
+                        <b>{{item.posicion}}</b>
+                        <img src="{{item.logo}}" alt="Logo" style="width: 30px; height: 30px; margin-left: 10px;" >
+                        {{item.equipo}}
+                    </td>
+                    <td>{{item.pj}}</td>
+                    <td>{{item.pg}}</td>
+                    <td>{{item.pe}}</td>
+                    <td>{{item.pp}}</td>
+                    <td>{{item.pt}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<div class="row" style="margin-top: 20px;" >
+    <div class="col-lg-12 col-md-12 col-sm-12" >
+        <table class="table table-sport table-striped">
+            <thead>
+                <tr>
+                    <th>Primera / Masculino</th>
+                    <th>PJ</th>
+                    <th>PG</th>
+                    <th>PE</th>
+                    <th>PP</th>
+                    <th>PT</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let item of dataTable">
+                    <td>
+                        <b>{{item.posicion}}</b>
+                        <img src="{{item.logo}}" alt="Logo" style="width: 30px; height: 30px; margin-left: 10px;" >
+                        {{item.equipo}}
+                    </td>
+                    <td>{{item.pj}}</td>
+                    <td>{{item.pg}}</td>
+                    <td>{{item.pe}}</td>
+                    <td>{{item.pp}}</td>
+                    <td>{{item.pt}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+<div class="row" style="margin-top: 20px;" >
+    <div class="col-lg-12 col-md-12 col-sm-12" >
+        <table class="table table-sport table-striped">
+            <thead>
+                <tr>
+                    <th>Segunda / Masculino</th>
+                    <th>PJ</th>
+                    <th>PG</th>
+                    <th>PE</th>
+                    <th>PP</th>
+                    <th>PT</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr *ngFor="let item of dataTable">
+                    <td>
+                        <b>{{item.posicion}}</b>
+                        <img src="{{item.logo}}" alt="Logo" style="width: 30px; height: 30px; margin-left: 10px;" >
+                        {{item.equipo}}
+                    </td>
+                    <td>{{item.pj}}</td>
+                    <td>{{item.pg}}</td>
+                    <td>{{item.pe}}</td>
+                    <td>{{item.pp}}</td>
+                    <td>{{item.pt}}</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+
+
